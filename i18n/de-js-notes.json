@@ -1,0 +1,22 @@
+{
+ "\nvar currentFilter = 'all';": "\ntravelNotes = travelNotes.map(emDeNote);\nvar currentFilter = 'all';",
+ "      if (!live.length) return;\n      travelNotes = live;": "      if (!live.length) return;\n      travelNotes = live.map(emDeNote);",
+ "var url = 'https://experiencemontenegro.com/notes/?n='": "var url = 'https://experiencemontenegro.com/de/notes/?n='",
+ "copyLabel.textContent = 'Copied!';": "copyLabel.textContent = 'Kopiert!';",
+ "copyLabel.textContent = 'Copy link';": "copyLabel.textContent = 'Link kopieren';",
+ "message: 'Subscribed via Travel Notes newsletter'": "message: '[Deutsch] Subscribed via Travel Notes newsletter'",
+ "function noteHref(n){ return '/notes/?n='": "function noteHref(n){ return '/de/notes/?n='",
+ "<div class=\"notes-empty-title\">Notes coming soon.</div><div class=\"notes-empty-sub\">Insider guides, hidden spots, seasonal tips, written from Podgorica.</div>": "<div class=\"notes-empty-title\">Bald gibt es hier Notizen.</div><div class=\"notes-empty-sub\">Insidertipps, versteckte Orte und saisonale Tipps, geschrieben in Podgorica.</div>",
+ "'<div class=\"featured-badge\">Featured</div>'": "'<div class=\"featured-badge\">Empfohlen</div>'",
+ "'<div class=\"featured-tag\">' + noteEsc(f.tag)": "'<div class=\"featured-tag\">' + noteEsc(emDeTag(f.tag))",
+ "<span class=\"featured-read\">Read note</span>": "<span class=\"featured-read\">Weiterlesen</span>",
+ "noteEsc(note.tag)": "noteEsc(emDeTag(note.tag))",
+ "<span class=\"note-read\">Read →</span>": "<span class=\"note-read\">Lesen →</span>",
+ "document.getElementById('nTag').textContent = n.tag;": "document.getElementById('nTag').textContent = emDeTag(n.tag);",
+ "'Local planner, Podgorica · '": "'Lokaler Reiseplaner, Podgorica · '",
+ "<div class=\"note-related-label\">Keep reading</div>": "<div class=\"note-related-label\">Weiterlesen</div>",
+ "noteEsc(r.tag)": "noteEsc(emDeTag(r.tag))",
+ "history.pushState(null, '', '/notes/');": "history.pushState(null, '', '/de/notes/');",
+ "'https://experiencemontenegro.com/notes', null)": "'https://experiencemontenegro.com/de/notes/', null)",
+ "history.replaceState(null, '', '/notes/?n=' + h)": "history.replaceState(null, '', '/de/notes/?n=' + h)"
+}

@@ -1,15 +1,9 @@
 {
  "'Please enter your name and a valid email address.'": "'Bitte geben Sie Ihren Namen und eine gültige E-Mail-Adresse ein.'",
- "'Sending…'": "'Wird gesendet…'",
  "'Something went wrong sending your request. Please try again, or reach me on WhatsApp.'": "'Beim Senden ist etwas schiefgegangen. Bitte versuchen Sie es erneut oder schreiben Sie mir auf WhatsApp.'",
  "'Sent ✦'": "'Gesendet ✦'",
- "'Send my request'": "'Anfrage senden'",
- "'Tell me the basics'": "'Das Wichtigste zuerst'",
- "'I need your first name and a valid email to reply to.'": "'Ich brauche Ihren Vornamen und eine gültige E-Mail, um zu antworten.'",
- "'That didn\\'t go through. Try again, or message me on WhatsApp and I\\'ll pick it up there.'": "'Das hat nicht geklappt. Bitte erneut versuchen oder mir auf WhatsApp schreiben.'",
  "' you picked. Here&rsquo;s what happens next:'": "' Sie ausgewählt haben. So geht es weiter:'",
- "'I have your dates and the ' + advs.length + ' adventure' + (advs.length > 1 ? 's' : '')": "'Ich habe Ihre Daten und die ' + advs.length + ' Abenteuer, die'",
- "'Plan ' + currentHeroAdventure": "currentHeroAdventure + ' planen'",
+ "'Plan ' + currentHeroAdventure": "emDeName(currentHeroAdventure) + ' planen'",
  "'Questions?'": "'Fragen?'",
  "'Chat with us'": "'Schreiben Sie uns'",
  "'Tap again'": "'Nochmal tippen'",
@@ -47,9 +41,8 @@
  "{ sea: 'dinners by the sea', konoba: 'local mountain konobas', sunset: 'sunsets with a glass of wine', surprise: 'being surprised by local spots' }": "{ sea: 'Abendessen am Meer', konoba: 'urige Konobas in den Bergen', sunset: 'Sonnenuntergänge mit einem Glas Wein', surprise: 'Überraschungen an lokalen Orten' }",
  "'Added to my trip \\u2713' : 'Add these to my trip'": "'Zur Reise hinzugefügt \\u2713' : 'Zu meiner Reise hinzufügen'",
  "'✓ Trip profile pre-filled — review and send below'": "'✓ Reiseprofil ausgefüllt — prüfen und unten absenden'",
- "'View your selected adventures'": "'Ihre ausgewählten Abenteuer ansehen'",
- "|| 'Added ✓')": "|| 'Hinzugefügt ✓')",
- "|| 'Add to my trip')": "|| 'Zur Reise hinzufügen')",
- "'One adventure, and the basics' : list.length + ' adventures, and the basics'": "'Ein Abenteuer und das Wichtigste' : list.length + ' Abenteuer und das Wichtigste'",
- "aria-label=\"Close\">&times;</button></div>'": "aria-label=\"Schließen\">&times;</button></div>'"
+ "aria-label=\"Close\">&times;</button></div>'": "aria-label=\"Schließen\">&times;</button></div>'",
+ "titleEl.innerHTML = title;": "titleEl.innerHTML = emDeName(title);",
+ "'<span class=\"quiz-adv-chip\"><svg width=\"9\" height=\"9\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"/></svg>' + n + '</span>'": "'<span class=\"quiz-adv-chip\"><svg width=\"9\" height=\"9\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 6 9 17 4 12\"/></svg>' + emDeName(n) + '</span>'",
+ "'That didn\\'t go through. <a href=\"/montenegro-travel-guide.pdf\" target=\"_blank\" style=\"color:inherit;text-decoration:underline;\">Download it directly here</a> instead.'": "'Das hat nicht geklappt. <a href=\"/montenegro-travel-guide.pdf\" target=\"_blank\" style=\"color:inherit;text-decoration:underline;\">Hier direkt herunterladen</a>.'"
 }

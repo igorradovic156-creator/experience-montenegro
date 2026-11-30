@@ -8,9 +8,5 @@
  "<meta name=\"twitter:title\" content=\"Experience Montenegro | Personal Travel Curation\">": "<meta name=\"twitter:title\" content=\"Experience Montenegro | Persönliche Reiseplanung\">",
  "<meta name=\"twitter:description\" content=\"A local plans your Montenegro trip from scratch. One simple fee, everything handled.\">": "<meta name=\"twitter:description\" content=\"Ein Einheimischer plant Ihre Montenegro-Reise von Grund auf. Eine Gebühr, alles erledigt.\">",
  "<meta name=\"description\" content=\"Tailored Montenegro adventures designed around you. Rafting, canyoning, coastal kayaking, wine tours, curated by a local expert. Personal contact within hours of securing your plan.\">": "<meta name=\"description\" content=\"Maßgeschneiderte Montenegro-Reisen, ganz nach Ihren Wünschen. Rafting, Canyoning, Kajak an der Küste, Weintouren – geplant von einem lokalen Experten. Persönlicher Kontakt innerhalb weniger Stunden.\">",
- "<a href=\"/\" class=\"nav-logo\"": "<a href=\"/de/\" class=\"nav-logo\"",
- "<a href=\"/de/\" class=\"nav-link nav-lang\" hreflang=\"de\" lang=\"de\" aria-label=\"Deutsch\">DE</a>": "<a href=\"/\" class=\"nav-link nav-lang\" hreflang=\"en\" lang=\"en\" aria-label=\"English\">EN</a>",
- "<a href=\"/\" class=\"on\" hreflang=\"en\">English</a><span>·</span><a href=\"/de/\" hreflang=\"de\" lang=\"de\">Deutsch</a>": "<a href=\"/\" hreflang=\"en\" lang=\"en\">English</a><span>·</span><a href=\"/de/\" class=\"on\" hreflang=\"de\">Deutsch</a>",
- "message: fullMessage,": "message: '[Deutsch] ' + fullMessage,",
- "message: msg,": "message: '[Deutsch] ' + msg,"
+ "message: fullMessage,": "message: '[Deutsch] ' + fullMessage,"
 }

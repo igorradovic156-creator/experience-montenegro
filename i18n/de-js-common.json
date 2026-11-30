@@ -1,0 +1,21 @@
+{
+ "'Sending…'": "'Wird gesendet…'",
+ "'Send my request'": "'Anfrage senden'",
+ "'Tell me the basics'": "'Das Wichtigste zuerst'",
+ "'I need your first name and a valid email to reply to.'": "'Ich brauche Ihren Vornamen und eine gültige E-Mail, um zu antworten.'",
+ "'That didn\\'t go through. Try again, or message me on WhatsApp and I\\'ll pick it up there.'": "'Das hat nicht geklappt. Bitte erneut versuchen oder mir auf WhatsApp schreiben.'",
+ "'I have your dates and the ' + advs.length + ' adventure' + (advs.length > 1 ? 's' : '')": "'Ich habe Ihre Daten und die ' + advs.length + ' Abenteuer, die'",
+ "'View your selected adventures'": "'Ihre ausgewählten Abenteuer ansehen'",
+ "|| 'Added ✓')": "|| 'Hinzugefügt ✓')",
+ "|| 'Add to my trip')": "|| 'Zur Reise hinzufügen')",
+ "'One adventure, and the basics' : list.length + ' adventures, and the basics'": "'Ein Abenteuer und das Wichtigste' : list.length + ' Abenteuer und das Wichtigste'",
+ "' adventure selected' : ' adventures selected'": "' Abenteuer ausgewählt' : ' Abenteuer ausgewählt'",
+ "'<span class=\"sel-chip\">' + escapeHtml(name) +": "'<span class=\"sel-chip\">' + escapeHtml(emDeName(name)) +",
+ "'<button type=\"button\" aria-label=\"Remove ' + escapeHtml(name) +": "'<button type=\"button\" aria-label=\"Entfernen: ' + escapeHtml(emDeName(name)) +",
+ "'<span class=\"emb-chip\">' + esc(n) +": "'<span class=\"emb-chip\">' + esc(emDeName(n)) +",
+ "'<button type=\"button\" aria-label=\"Remove ' + esc(n) +": "'<button type=\"button\" aria-label=\"Entfernen: ' + esc(emDeName(n)) +",
+ "'<span>+</span>' + escapeHtml(n) + '</button>'": "'<span>+</span>' + escapeHtml(emDeName(n)) + '</button>'",
+ "message: msg,": "message: '[Deutsch] ' + msg,",
+ "' you picked. I\\'ll come back within hours with what actually fits them together &mdash; check your inbox, and your spam folder just in case.'": "' Sie ausgewählt haben. Ich melde mich innerhalb weniger Stunden mit dem, was wirklich zusammenpasst &mdash; schauen Sie in Ihr Postfach und sicherheitshalber in den Spam-Ordner.'",
+ "location.href='/#plan'": "location.href='/de/#plan'"
+}

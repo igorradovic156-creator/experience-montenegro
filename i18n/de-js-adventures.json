@@ -1,0 +1,15 @@
+{
+ "var EM_SB_URL = ": "ACTS = ACTS.map(emDeAdv);\nvar EM_SB_URL = ",
+ "      if(!live.length) return false;\n      ACTS = live;": "      if(!live.length) return false;\n      ACTS = live.map(emDeAdv);",
+ "'<span class=\"act-card-badge\">'+esc(a.cat)+'</span>'": "'<span class=\"act-card-badge\">'+esc(emDeCat(a.cat))+'</span>'",
+ "data-adv-toggle=\"'+esc(a.name)+'\" data-add=\"＋\" data-added=\"✓\" aria-label=\"Add to my trip\"": "data-adv-toggle=\"'+esc(a.en)+'\" data-add=\"＋\" data-added=\"✓\" aria-label=\"Zur Reise hinzufügen\"",
+ "var nm = a.name.replace(/'/g,\"\\\\'\");": "var nm = a.en.replace(/'/g,\"\\\\'\");",
+ "'<div class=\"act-card-more\">See details'+(a.price? '<span class=\"act-card-price\">from <b>\\u20ac'+a.price+'</b></span>' : '')": "'<div class=\"act-card-more\">Details ansehen'+(a.price? '<span class=\"act-card-price\">ab <b>\\u20ac'+a.price+'</b></span>' : '')",
+ "document.getElementById('mdBadge').textContent = a.cat;": "document.getElementById('mdBadge').textContent = emDeCat(a.cat);",
+ "'</b><span>'+esc(a.unit||'per person')+'</span><i>paid to host</i>'": "'</b><span>'+esc(emDeUnit(a.unit||'per person'))+'</span><i>direkt an den Gastgeber</i>'",
+ "'<li><b>'+esc(f[0])+'</b>'+esc(f[1])+'</li>'": "'<li><b>'+esc(emDeFact(f[0]))+'</b>'+esc(f[1])+'</li>'",
+ "sessionStorage.setItem('em_activity', a.name)": "sessionStorage.setItem('em_activity', a.en)",
+ "if (window.EMShortlist) EMShortlist.add(a.name);": "if (window.EMShortlist) EMShortlist.add(a.en);",
+ "addBtn.setAttribute('data-adv-toggle', a.name);": "addBtn.setAttribute('data-adv-toggle', a.en);",
+ "\"name\":\"Montenegro Adventures & Experiences\"": "\"name\":\"Abenteuer & Erlebnisse in Montenegro\""
+}
