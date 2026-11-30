@@ -3911,5 +3911,55 @@ select{appearance:none;-webkit-appearance:none;padding-right:2.4rem!important;
   footer{padding-top:2.75rem!important;padding-bottom:7rem!important;gap:1.2rem;}
 }
 </style>
+<style id="emUX">
+/* ── UX polish ── */
+/* 1 · pulse to confirm */
+@keyframes uxPulse{0%{box-shadow:0 0 0 0 rgba(95,192,162,.55);transform:scale(1);}35%{transform:scale(1.06);}100%{box-shadow:0 0 0 16px rgba(95,192,162,0);transform:scale(1);}}
+.ux-pulse{animation:uxPulse .6s cubic-bezier(.2,.8,.2,1);}
+/* 3 · crossfade the check on picked cards with a blur */
+.show-card::before{transition:opacity .35s ease,filter .35s ease,transform .35s cubic-bezier(.2,.8,.2,1);}
+.show-card:not(.active)::before{opacity:0;filter:blur(6px);transform:scale(.6);}
+.show-card.active::before{opacity:1;filter:blur(0);transform:scale(1);}
+/* 5 · reveal section titles with a mask */
+.ux-mask{clip-path:inset(0 0 100% 0);transform:translateY(14px);transition:clip-path .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);}
+.ux-mask.ux-in{clip-path:inset(0 0 -10% 0);transform:none;}
+/* 6 · stage the focus: page recedes behind the booking window */
+.ux-stage > *:not(#emBook):not(.mobile-menu):not(.mobile-menu-overlay):not(script):not(style){transition:filter .4s ease,transform .4s ease;}
+.ux-stage.ux-dim > *:not(#emBook):not(.mobile-menu):not(.mobile-menu-overlay):not(script):not(style):not(nav):not(#emBar){filter:blur(3px) brightness(.7);}
+/* 7 · Fitts: comfortable tap targets on phones */
+@media (max-width:768px){
+  .faq-q{min-height:52px;}
+  .nf-btn,.sel-add-btn,.rm-chips button,.occ-card,.emb-chip{min-height:44px;}
+  .showcase-arrow{min-width:44px;min-height:44px;}
+}
+/* 9 · Doherty: a small spinner next to "Sending…" */
+.emb-go:disabled::after,.submit-btn:disabled::after{content:'';display:inline-block;width:12px;height:12px;margin-left:.6rem;vertical-align:-2px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:uxSpin .7s linear infinite;}
+@keyframes uxSpin{to{transform:rotate(360deg);}}
+/* 2 · FAQ expands in place, smoother */
+.faq-a{transition:max-height .45s cubic-bezier(.2,.8,.2,1),padding .35s ease,opacity .35s ease!important;opacity:0;}
+.faq-item.open .faq-a{opacity:1;}
+@media (prefers-reduced-motion:reduce){.ux-mask{clip-path:none;transform:none;transition:none;}.ux-pulse{animation:none;}}
+</style>
+<script>
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function pulse(el){ if(!el||reduce) return; el.classList.remove('ux-pulse'); void el.offsetWidth; el.classList.add('ux-pulse'); }
+  /* 1 · pulse whatever shows the shortlist when it changes */
+  document.addEventListener('shortlist:change',function(){
+    pulse(document.querySelector('#emBar .eb-go')); pulse(document.getElementById('emPill'));
+    pulse(document.querySelector('.show-card.active'));
+  });
+  /* 5 · mask-reveal section titles */
+  if('IntersectionObserver' in window && !reduce){
+    /* watch the title's parent: a clipped element never counts as visible */
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ (e.target.__uxT||[]).forEach(function(t){ t.classList.add('ux-in'); }); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -15% 0px'});
+    document.querySelectorAll('.section-title').forEach(function(t){ var p=t.parentElement; while(p && getComputedStyle(p).display==='contents') p=p.parentElement; if(t.getBoundingClientRect().top>window.innerHeight && p){ t.classList.add('ux-mask'); (p.__uxT=p.__uxT||[]).push(t); io.observe(p); } });
+  }
+  /* 6 · stage the focus when the booking window opens */
+  document.body.classList.add('ux-stage');
+  var bk=document.getElementById('emBook');
+  if(bk&&'MutationObserver' in window){ new MutationObserver(function(){ document.body.classList.toggle('ux-dim',bk.classList.contains('open')); }).observe(bk,{attributes:true,attributeFilter:['class']}); }
+})();
+</script>
 </body>
 </html>
