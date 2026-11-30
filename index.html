@@ -6,6 +6,9 @@
 <title>Experience Montenegro | Personal Travel Curation</title>
 <link rel="preload" href="/js/kayak.js" as="script">
   <link rel="canonical" href="https://experiencemontenegro.com/">
+  <link rel="alternate" hreflang="en" href="https://experiencemontenegro.com/">
+  <link rel="alternate" hreflang="de" href="https://experiencemontenegro.com/de/">
+  <link rel="alternate" hreflang="x-default" href="https://experiencemontenegro.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Experience Montenegro">
   <meta property="og:title" content="Experience Montenegro | Personal Travel Curation">
@@ -1234,6 +1237,7 @@ select{color:#f5f2ee;}
   window.EMAttr = a;
 })();
 </script>
+<style id="emLang">.nav-lang{font-size:.72rem!important;letter-spacing:.12em;opacity:.75;border:1px solid rgba(245,242,238,.25);border-radius:999px;padding:.3rem .6rem!important;}.nav-lang:hover{opacity:1;}.mm-lang{display:flex;gap:.6rem;align-items:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 1.2rem;color:rgba(245,242,238,.45);}.mm-lang a{color:rgba(245,242,238,.6);text-decoration:none;}.mm-lang a.on{color:#e0b24a;}</style>
 <style id="emNavGuide">.nav-guide{display:inline-flex!important;align-items:center;gap:.4rem;color:#e0b24a!important;}.nav-guide svg{flex-shrink:0;}.nav-guide:hover{color:#f0c96a!important;}</style>
 </head>
 <body>
@@ -1256,6 +1260,7 @@ select{color:#f5f2ee;}
     <a href="/adventures" class="nav-link nav-activities">Adventures</a>
     <a href="/notes" class="nav-link">Travel Notes</a>
     <a href="#travel-guide" class="nav-link nav-guide" onclick="setTimeout(function(){var e=document.getElementById('guideEmail');if(e)e.focus({preventScroll:true});},700);"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M12 11v6M9.5 14.5L12 17l2.5-2.5"/></svg>Free Guide</a>
+    <a href="/de/" class="nav-link nav-lang" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
     <a href="#plan" class="nav-cta">Plan My Trip</a>
   </div>
   <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
@@ -1275,6 +1280,7 @@ select{color:#f5f2ee;}
     </div>
     <button class="mobile-menu-close" onclick="closeMobileMenu()" aria-label="Close">&times;</button>
   </div>
+  <div class="mm-lang"><a href="/" class="on" hreflang="en">English</a><span>·</span><a href="/de/" hreflang="de" lang="de">Deutsch</a></div>
   <div class="mobile-menu-links">
     <a href="/adventures" onclick="closeMobileMenu()"><span class="mm-num">01</span>Adventures</a>
     <a href="#how" onclick="closeMobileMenu()"><span class="mm-num">02</span>How it works</a>
