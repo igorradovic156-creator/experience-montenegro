@@ -11,13 +11,13 @@
   <meta property="og:title" content="Experience Montenegro | Personal Travel Curation">
   <meta property="og:description" content="A local plans your Montenegro trip from scratch: adventure, coast, food and hidden places. One simple fee, everything handled.">
   <meta property="og:url" content="https://experiencemontenegro.com/">
-  <meta property="og:image" content="https://experiencemontenegro.com/img/og-logo.png">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://experiencemontenegro.com/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Experience Montenegro | Personal Travel Curation">
   <meta name="twitter:description" content="A local plans your Montenegro trip from scratch. One simple fee, everything handled.">
-  <meta name="twitter:image" content="https://experiencemontenegro.com/img/og-logo.png">
+  <meta name="twitter:image" content="https://experiencemontenegro.com/img/og-cover.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -1822,7 +1822,16 @@ select{color:#f5f2ee;}
     <div class="success-msg" id="successMsg">
       <div class="check">✦</div>
       <h3>Request received.</h3>
-      <p><strong>I'll personally reach out within a few hours</strong> to discuss your trip and the next steps. Check your inbox and get ready for Montenegro.</p>
+      <p>Thank you. Here&rsquo;s what happens next:</p>
+      <ol class="ty-steps">
+        <li><b>Now</b><span>A confirmation lands in your inbox. If you can&rsquo;t see it, check spam and mark it &ldquo;not spam&rdquo; so my reply reaches you.</span></li>
+        <li><b>Within a few hours</b><span>I reply personally, usually with a question or two about your pace and what you&rsquo;d love to see.</span></li>
+        <li><b>Once we agree</b><span>You receive your private itinerary link: every day, every host and every map pin, on your phone.</span></li>
+      </ol>
+      <div class="ty-actions">
+        <a class="ty-wa" href="https://wa.me/38269778808" target="_blank" rel="noopener">Message me on WhatsApp</a>
+        <a class="ty-link" href="/notes">Meanwhile, read the travel notes &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
@@ -3361,8 +3370,17 @@ function closeMobileMenu() {
     <div class="emb-done" id="embDone" style="display:none;">
       <div class="emb-done-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
       <h3>Got it.</h3>
-      <p id="embDoneMsg">I'll be in touch shortly &mdash; check your inbox, and your spam folder just in case.</p>
-      <button class="emb-go" onclick="embClose()" style="max-width:220px;margin:0 auto;">Close</button>
+      <p id="embDoneMsg">Thank you. Here&rsquo;s what happens next:</p>
+      <ol class="ty-steps">
+        <li><b>Now</b><span>A confirmation lands in your inbox. If you can&rsquo;t see it, check spam and mark it &ldquo;not spam&rdquo; so my reply reaches you.</span></li>
+        <li><b>Within a few hours</b><span>I reply personally, usually with a question or two about your pace and what you&rsquo;d love to see.</span></li>
+        <li><b>Once we agree</b><span>You receive your private itinerary link: every day, every host and every map pin, on your phone.</span></li>
+      </ol>
+      <div class="ty-actions">
+        <a class="ty-wa" href="https://wa.me/38269778808" target="_blank" rel="noopener">Message me on WhatsApp</a>
+        <a class="ty-link" href="/notes">Meanwhile, read the travel notes &rarr;</a>
+      </div>
+      <button class="emb-go ty-close" onclick="embClose()">Close</button>
     </div>
   </div>
 </div>
@@ -3478,8 +3496,7 @@ function closeMobileMenu() {
 
     if (advs.length) {
       document.getElementById('embDoneMsg').innerHTML =
-        'I have your dates and the ' + advs.length + ' adventure' + (advs.length > 1 ? 's' : '') +
-        ' you picked. I\'ll come back within hours with what actually fits them together &mdash; check your inbox, and your spam folder just in case.';
+        'I have your dates and the ' + advs.length + ' adventure' + (advs.length > 1 ? 's' : '') + ' you picked. Here&rsquo;s what happens next:';
     }
     if (window.EMShortlist) EMShortlist.clear();
     document.getElementById('embForm').style.display = 'none';
@@ -3617,6 +3634,22 @@ function closeMobileMenu() {
 })();
 </script>
 <style id="emPolish">
+/* thank-you: what happens next */
+.success-msg{text-align:left!important;}
+.success-msg .check,.success-msg h3{text-align:center;}
+.success-msg > p{text-align:center;}
+.ty-steps{list-style:none;counter-reset:ty;margin:1.4rem 0 1.4rem;padding:0;display:grid;gap:.9rem;text-align:left;}
+.ty-steps li{counter-increment:ty;position:relative;padding-left:2.6rem;}
+.ty-steps li::before{content:counter(ty);position:absolute;left:0;top:0;width:1.8rem;height:1.8rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:.95rem;color:#5fc0a2;background:rgba(46,139,114,.14);border:1px solid rgba(95,192,162,.35);}
+.ty-steps li:not(:last-child)::after{content:'';position:absolute;left:.88rem;top:2rem;bottom:-.8rem;width:1px;background:rgba(95,192,162,.25);}
+.ty-steps b{display:block;font-size:.8rem;font-weight:600;color:#fff;margin-bottom:.15rem;}
+.ty-steps span{display:block;font-size:.8rem;line-height:1.6;color:rgba(245,242,238,.62);}
+.ty-actions{display:flex;flex-direction:column;align-items:center;gap:.8rem;}
+.ty-wa{display:block;width:100%;max-width:300px;text-align:center;padding:.85rem 1rem;border-radius:10px;background:#25D366;color:#06301a;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;text-decoration:none;}
+.ty-link{font-size:.78rem;color:var(--stone);text-decoration:none;border-bottom:1px solid rgba(200,184,154,.3);}
+.emb-done .ty-steps{max-width:24rem;margin-left:auto;margin-right:auto;}
+.emb-done .ty-close{max-width:220px;margin:1rem auto 0;display:block;background:transparent!important;border:1px solid rgba(200,184,154,.3)!important;}
+
 /* hero video (phones only; desktop keeps the photo) */
 #heroVid{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:0;opacity:0;transition:opacity .6s ease;pointer-events:none;}
 @media (max-width:768px){.hero-overlay{background:linear-gradient(to bottom,rgba(10,14,10,.45) 0%,rgba(10,14,10,.12) 26%,rgba(16,22,16,.42) 64%,rgba(20,24,18,.75) 86%,#20231c 100%)!important;}#heroVid{display:block;inset:0 0 auto 0;height:calc(100% - var(--rail-overlap,80px));}#heroVid.on{opacity:1;}#heroBg,#heroBg2{animation:none!important;}}
